@@ -1,0 +1,51 @@
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln.iml
+*.sln.DotSettings
+*.suo
+*.user
+*.userosscache
+
+# JetBrains Rider
+*.rider/
+.idea/
+
+# Build outputs
+bin/
+obj/
+out/
+TestResults/
+
+# NuGet
+*.nupkg
+.packages/
+.nuget/packages/
+
+# .NET tool cache
+.dotnet/tools/
+
+# User secrets / local config
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+local.settings.json
+.env
+
+# Logs, temp, coverage
+*.log
+*.tmp
+*.temp
+*.cache
+*.coverage
+coverage*
+*.coveragexml
+
+# OS files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Misc
+node_modules/
